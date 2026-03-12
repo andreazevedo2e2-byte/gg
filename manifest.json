@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Maker - AI Chat Tester",
+  "version": "2.0.0",
+  "description": "A popup chat interface for testing AI prompts with persistent history via Supabase.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.openai.com/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.groq.com/*",
+    "https://*.supabase.co/*",
+    "https://*.upstash.io/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Prompt Maker"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
